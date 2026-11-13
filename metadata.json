@@ -1,0 +1,6 @@
+{
+  "name": "Apogee Research",
+  "description": "Dark-mode Space Research and Orbital Physics Agent with live NASA APOD scientific synthesis, propulsion modeling, and orbital trajectory analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
